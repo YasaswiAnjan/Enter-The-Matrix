@@ -1,7 +1,5 @@
 # Enter The Matrix — Digital Rain
 
-![Digital Rain](screenshot.png)
-
 A faithful, dependency-free recreation of the iconic **_"digital rain"_** effect from *The Matrix*, built with vanilla HTML5 Canvas.
 
 ![HTML](https://img.shields.io/badge/HTML-HTML5-eeeeee?logo=html5&logoColor=red)
@@ -12,6 +10,7 @@ A faithful, dependency-free recreation of the iconic **_"digital rain"_** effect
 
 - **Authentic Matrix effect** — coherent vertical streams of green characters; not just a snowstorm.
 - **Mixed character set** — Japanese Katakana + ASCII letters + numbers (toggleable).
+
 - **Smooth animation** — frame-rate independent, painted at ~60fps with a fading trail.
 - **Crisp on retina** — canvas backing resolution scales with `devicePixelRatio`.
 - **Accessible** — honors `prefers-reduced-motion`; full keyboard control (`Space`, `R`).
@@ -81,8 +80,7 @@ enter-the-matrix/
 ├── script.js           # Rain animation engine + controls
 ├── package.json        # Metadata + dev script
 ├── LICENSE             # MIT License
-├── README.md           # You are here
-└── screenshot.png      # Demo screenshot
+└── README.md           # You are here
 ```
 
 ## Contributing
