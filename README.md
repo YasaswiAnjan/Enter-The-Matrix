@@ -1,8 +1,12 @@
 # Enter The Matrix — Digital Rain
 
-A faithful, dependency-free recreation of the iconic **"digital rain"** effect from *The Matrix*, built with vanilla HTML5 Canvas.
-
 ![Digital Rain](screenshot.png)
+
+A faithful, dependency-free recreation of the iconic **_"digital rain"_** effect from *The Matrix*, built with vanilla HTML5 Canvas.
+
+![HTML](https://img.shields.io/badge/HTML-HTML5-eeeeee?logo=html5&logoColor=red)
+![CSS](https://img.shields.io/badge/CSS-CSS3-264de4?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES2021-F7DF1E?logo=javascript&logoColor=black)
 
 ## Features
 
@@ -37,6 +41,16 @@ python3 -m http.server 8000
 ```
 
 Alternatively, open `index.html` directly in any modern browser.
+
+## Live demo
+
+Push this folder to a GitHub repo (e.g. `Enter-The-Matrix`) and enable
+[GitHub Pages](https://docs.github.com/en/pages) → "Deploy from a branch" →
+`main`. Then visit:
+
+```
+https://<your-username>.github.io/Enter-The-Matrix/
+```
 
 ## How it works
 
