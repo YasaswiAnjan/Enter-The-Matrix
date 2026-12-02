@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enter The Matrix — Digital Rain</title>
+  <meta name="description" content="A faithful recreation of the iconic 'digital rain' effect from The Matrix, built with vanilla HTML5 Canvas.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F0'/%3E%3Ctext x='16' y='23' font-family='monospace' font-size='20' text-anchor='middle' fill='%23000'%3E0%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="matrix" aria-label="Matrix digital rain animation"></canvas>
+
+  <div class="controls" role="group" aria-label="Matrix rain controls">
+    <button id="pause" class="btn" aria-label="Pause / Play">Pause</button>
+
+    <div class="control">
+      <label for="speed">Speed</label>
+      <input id="speed" class="range" type="range" min="1" max="20" value="8" step="0.5" aria-label="Animation speed">
+    </div>
+
+    <div class="control">
+      <label for="charset">Characters</label>
+      <select id="charset" aria-label="Character set">
+        <option value="both">Katakana + ASCII</option>
+        <option value="katakana">Katakana only</option>
+        <option value="ascii">Alphabet only</option>
+        <option value="numbers">Numbers only</option>
+      </select>
+    </div>
+
+    <div class="control">
+      <label for="color">Color</label>
+      <input id="color" class="color" type="color" value="#0F0" aria-label="Rain color">
+    </div>
+
+    <div class="control">
+      <label for="density">Density</label>
+      <input id="density" class="range" type="range" min="4" max="24" value="12" step="1" aria-label="Number of columns">
+    </div>
+  </div>
+
+  <div class="hint" role="status" aria-live="polite">
+    Press <kbd>Space</kbd> to pause · <kbd>R</kbd> to reset
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

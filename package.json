@@ -1,0 +1,24 @@
+{
+  "name": "enter-the-matrix",
+  "version": "1.0.0",
+  "description": "Matrix Digital Rain — a faithful, dependency-free HTML5 Canvas recreation of the iconic 'digital rain' effect.",
+  "private": true,
+  "license": "MIT",
+  "author": "Yasaswi Anjan",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "start": "npm run dev",
+    "test": "node --check script.js"
+  },
+  "keywords": [
+    "matrix",
+    "digital-rain",
+    "canvas",
+    "animation",
+    "javascript",
+    "vanilla"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
